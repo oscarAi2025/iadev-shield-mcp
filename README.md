@@ -4,6 +4,8 @@
 
 [Open the dashboard demo](https://shield.iadevinvestiments.com/dashboard#example=FPRPRPPPPPRP) · [Download ZIP](https://github.com/oscarAi2025/iadev-shield-mcp/archive/refs/heads/main.zip) · [Get Shield CLI](https://github.com/oscarAi2025/iadev-shield-cli) · [Privacy](#privacy)
 
+[**Ver cursos de ciberseguridad en IA desde 29 USD ↗**](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=mcp_top#rutas) · [**Pedir presupuesto a Óscar para mi app ↗**](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=shield_consultoria&utm_content=mcp_top#oscar)
+
 ## Connect in a minute
 
 In a client that supports remote MCP, add this Streamable HTTP URL with authentication set to **None**. Availability depends on your client and workspace permissions.
@@ -56,6 +58,20 @@ The remote tool accepts check states and language or an example request. It comp
 
 Free to run locally and use with your own projects. Use the results as configuration guidance. Verify changes before deployment. No guarantee of security, uptime or fitness for a particular purpose.
 
-[Explore IA DEV Shield](https://shield.iadevinvestiments.com/) · [Formación en ciberseguridad e IA](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/)
+## ¿Qué haces después del informe?
 
-If this helped with a release, please star the repository.
+**Shield sigue siendo gratis.** Si quieres aprender con casos prácticos o revisar una entrega con ayuda, elige la opción que encaje contigo.
+
+| Objetivo | Qué vas a trabajar | Siguiente paso |
+| --- | --- | --- |
+| Aprender a protegerte | Reconoce suplantaciones y prepara un protocolo familiar. | [Curso Personal · 29 USD](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=mcp_personal#rutas) |
+| Formar a tu equipo | Decide qué datos compartir con la IA y quién autoriza cada operación. | [Curso Empresa · 99 USD por persona](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=mcp_empresa#rutas) |
+| Aprender a auditar sistemas de IA | Completa 21 prácticas y documenta un proyecto de auditoría. | [Ver el máster · 150 USD](https://www.iadevinvestiments.com/master-ciberseguridad-inteligencia-artificial/?utm_source=github&utm_medium=readme&utm_campaign=shield_academy&utm_content=mcp_master#rutas) |
+
+Formación online en español · Pago único · IA DEV Academy
+
+**¿Vas a entregar una app a un cliente?** En una sesión privada con Óscar Domínguez, revisa qué corregir primero y cómo validar cada cambio. Indica el tipo de proyecto y tu fecha de entrega. Evita compartir código privado o credenciales.
+
+[**Pedir presupuesto por WhatsApp o correo →**](https://shield.iadevinvestiments.com/?utm_source=github&utm_medium=readme&utm_campaign=shield_consultoria&utm_content=mcp_review#oscar) · [Seguir con Shield gratis](https://shield.iadevinvestiments.com/#descargas)
+
+**Did Shield help you ship?** Give this repository a ⭐ on GitHub.
